@@ -2,14 +2,14 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const mongoose = require('mongoose');
-const authRoutes = require('./routes/auth');
-const courseRoutes = require('./routes/courses');
-const userRoutes = require('./routes/users');
-const notificationRoutes = require('./routes/notifications');
-const reviewRoutes = require('./routes/reviews');
-const paymentRoutes = require('./routes/payments');
-const adminRoutes = require('./routes/admin');
-const uploadRoutes = require('./routes/upload');
+const authRoutes = require('../src/routes/auth');
+const courseRoutes = require('../src/routes/courses');
+const userRoutes = require('../src/routes/users');
+const notificationRoutes = require('../src/routes/notifications');
+const reviewRoutes = require('../src/routes/reviews');
+const paymentRoutes = require('../src/routes/payments');
+const adminRoutes = require('../src/routes/admin');
+const uploadRoutes = require('../src/routes/upload');
 
 const app = express();
 
